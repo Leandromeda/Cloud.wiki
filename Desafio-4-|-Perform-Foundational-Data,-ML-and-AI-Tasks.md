@@ -153,8 +153,6 @@ Estrutura do arquivo `gs://cloud-training/gsp323/runs.csv`:
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe0089cb-3b2c-4603-8cc0-1b5a8c4a9d7f/Untitled.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2c0176a-374c-4693-af07-a9899c1fc51f/Untitled.png)
-
 3.1 - No final, no painel a direita mostra todos os passos feitos até agora
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e14dcb7b-942f-4966-aceb-608256bee465/Untitled.png)
@@ -276,7 +274,3 @@ gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.
 6 - Verifique a atividade
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb34eebf-cca9-4023-b74c-c9fbfc1483b1/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9efc636-57c9-4695-81a5-0bda72ed46d4/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/def8150f-8f66-4f1e-a065-80204a1963d7/Untitled.png)
