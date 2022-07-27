@@ -5,7 +5,7 @@ Link do desafio final: [https://www.cloudskillsboost.google/focuses/12068](https
 ## Tarefa 1
 
 **VPC NETWORK > FIREWALL**
-- DELETE O FIREWALL QUE ESTÁ CRIADO (O MEU VEIO COM O NOME OPEN-ACCESS)
+- Delete o firewall que está criado (o meu veio com o nome open-access)
 
 ## Tarefa 2
 
@@ -17,28 +17,27 @@ tela
 ## Tarefa 3
 
 **VPC NETWORK > FIREWALL**
-- CREATE A FIREWALL RULE
-- NO NOME COLOQUE UM NOME DE SUA ESCOLHA
-- EM NETWORK SELECIONE A NETWORK QUE APARECER (NO MEU FOI O ACME-VPC)
-- EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME DESCRITO NA IMAGEM ABAIXO
+- Create a firewall rule;
+- No nome coloque um nome de sua escolha;
+- Em network selecione a network que aparecer (no meu foi o acme-vpc);
+- Em target tags é a tag que o lab te sugeriu conforme descrito na imagem abaixo.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
-[[CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e ABRA EM UMA NOVA JANELA PQ VOCÊ VAI
-PRECISAR DE UMA INFORMAÇÃO QUE ESTÁ NESSA PÁGINA
+[CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar de uma informação que está nessa página.
 
-AGORA VOCÊ COPIA O IP QUE ESTÁ NA PÁGINA QUE VC ABRIU ANTERIORMENTE
+Agora você copia o IP que está na página aberta anteriormente.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
 
-- NO CAMPO Source IPv4 ranges COLE O IP QUE VC COPIOU ANTERIORMENTE
+- NO CAMPO Source IPv4 ranges COLE O IP QUE VOCÊ COPIOU ANTERIORMENTE
 - EM PROTOCOLS AND PORTS HABILITE TCP E COLOQUE A PORTA 22 CONFORME ELE PEDE NO
 LAB.
 - CLIQUE EM CRIAR
 - AGORA VOCÊ VAI TER QUE INSERIR ESSA MESMA REGRA DENTRO DA VM.
 **COMPUTE ENGINE > VM MACHINES**
 - ABRA A VM BASTION E CLIQUE EM EDIT E NO CAMPO NETWORK TAGS, COLOQUE A MESMA
-- TAG QUE VC UTILIZOU LÁ EM CIMA E CLIQUE EM SAVE.
+- TAG QUE VOCÊ UTILIZOU LÁ EM CIMA E CLIQUE EM SAVE.
 
 ## Tarefa 4
 
@@ -86,6 +85,6 @@ NA TELA SSH COLOQUE O COMANDO:
 gcloud compute ssh juice-shop --internal-ip
 ```
 
-COM ESSE COMANDO ELE ACESSA A MAQUINA **JUICE-SHOP**
+Com esse comando você acessa a máquina **juice-shop**
 
-- PRESSIONE ENTER 2 VEZES E DE O CHECK NO LAB
+- Pressione enter 2 vezes e de o check no lab.
