@@ -109,10 +109,6 @@ hdfs dfs -cp gs://cloud-training/gsp323/data.txt /data.txt
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4784f7cc-6b38-4d08-be31-75e3322a7ab7/Untitled.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/275af2c1-d75f-42f1-b49b-cb3d1d66712c/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d5cd89a-511e-4d2e-af49-fce828db70ac/Untitled.png)
-
 # Tarefa 3: execute um job simples com o Dataprep
 
 Você já importou arquivos de dados com o Dataprep e os transformou para gerar visualizações. Agora use o Dataprep para importar um arquivo CSV (descrito abaixo) com os dados de execução do laboratório.
