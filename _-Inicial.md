@@ -1,3 +1,3 @@
-# Bem-vindo!
+### Bem-vindo!
 
-Selecione um desafio. \o/
+Selecione um desafio ao lado. \o/
