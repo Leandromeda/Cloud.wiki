@@ -45,9 +45,7 @@ Você precisará certificar-se que:
 
 3.2 - Clicar em Run Job e aguardar o término para validar a atividade
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-11.png)
-
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-12.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-11.png)  ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-12.png)
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-13.png)
 
