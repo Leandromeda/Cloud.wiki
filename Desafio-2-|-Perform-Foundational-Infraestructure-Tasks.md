@@ -8,19 +8,19 @@ Link do Desafio: [https://google.qwiklabs.com/focuses/10379](https://google.qwik
 
 Fazer pelo Cloud Console
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1ba42667-d19e-4a45-aa42-8a63fdc5802d/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d2-t1-1.png)
 
 **Tarefa 2: crie um tópico do Pub/Sub**
 
 Fazer pelo Cloud Console:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8d232d36-e628-4fab-8a00-b23455f1019c/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d2-t2-1.png)
 
 **Tarefa 3: crie a miniatura da função do Cloud**
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/332ea226-d7f2-4101-9fc6-927f795dd32d/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d2-t3-1.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/71d76160-0e91-4fe4-96d5-3f1e5e5ac490/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d2-t3-2.png)
 
 **Tarefa 4: remova o engenheiro de nuvem anterior**
 
