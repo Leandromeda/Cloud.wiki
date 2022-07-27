@@ -17,43 +17,43 @@ Você precisará certificar-se que:
 
 1 - Criar um bucket no Cloud Storage com o nome fornecido e na região especificada
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/23786ac6-fc12-4b3c-8dbc-e1b9a2f1c2a1/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-1.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/22515545-eb4b-42d1-8029-bfdce53b1b50/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-2.png)
 
 1.1 - Certificar-se que o bucket é público para não ter problemas com acesso. Clicar em Create no final da configuração
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/28497855-c59b-4c9e-8695-cd625361f966/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-3.png)
 
 2 - Criar um dataset no BigQuery
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e4416b33-b9e3-405f-a9d6-6f20ff92c467/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-4.png)
 
 2.1 - Colocar o Dataset_ID e a região fornecida. Clicar em Create Dataset
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b84cc0e4-74e1-4efa-91ad-eb542db58e37/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-5.png)
 
 3 - Criar um Job no Dataflow com os dados fornecidos. Clicar em Create
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c685a4cf-9529-47e7-ab3d-293b5532d70e/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-6.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2063b5f8-2538-48c1-8b28-3c7c3112bed0/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-7.png)
 
 3.1 - Em dataflow template escolher “**Text Files on Cloud Storage to BigQuery**” (batch) e preencher com dos dados forncecidos.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/228d850d-8d03-46df-b0a4-4d6204808c25/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-8.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b80c202e-98d3-4db9-9c9b-7299b5b002fc/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-9.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/706e2994-24f8-4b8a-8953-571d69e0b132/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-10.png)
 
 3.2 - Clicar em Run Job e aguardar o término para validar a atividade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/840901ac-4034-4085-8e49-0fec8cff8838/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-11.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a180ccae-2eab-40fb-970a-78c98b5c5f64/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-12.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/abb3e5e0-b5a3-44f7-86ed-634f200afd68/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-13.png)
 
 # Tarefa 2: execute um job simples com o Dataproc
 
@@ -63,27 +63,27 @@ Antes disso, faça login em um dos nós do cluster e copie o arquivo /data.txt n
 
 Use os valores abaixo para executar um job do Dataproc.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/af5a3ca5-15d2-4c51-b3d1-0faf3f706c7c/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-1.png)
 
 1 - Criar um cluster para o Dataproc. Clicar em Create Cluster.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5b489877-5974-4e1b-a815-2d443cdb2fe7/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-2.png)
 
 1.1 - Definir a região para a mesma fornecida no início. Não mexer no restante da configuração. Clicar em Create ao final e aguardar a criação e alocação das VM’s.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/32709c20-c65a-4fcc-adca-c80a052ba6ec/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-3.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e9ddf4d-5548-45dd-9bf9-b78e31c74ae8/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-4.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bccbbccc-6195-42a8-a77b-b0cfa5756873/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-5.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/51af34da-07e7-405a-912e-3030ce039277/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-6.png)
 
 2 - Fazer login SSH em um dos nós do cluster.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/072eb3bc-84ad-4fd5-8318-0cee24679cac/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-7.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e4eb315b-8404-470a-a8a2-f0ae383db509/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-8.png)
 
 2.1 - Copiar o arquivo data.txt para a VM
 
@@ -93,21 +93,21 @@ Use os valores abaixo para executar um job do Dataproc.
 hdfs dfs -cp gs://cloud-training/gsp323/data.txt /data.txt
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/63e354db-b5d5-41be-a0d5-597a2b473490/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-9.png)
 
 3 - Voltar no Dataproc, clicar no cluster criado anteriormente. Clicar em Submit Job
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/531cb351-2895-4455-8efd-1755b41d8954/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-10.png)
 
 3.1 - Preencher com os dados fornecidos para gerar o job. Clicar em Submit ao final.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4027b26f-39ad-4114-bae8-271bc2a09f79/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-11.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0f2e4294-ef82-41fb-b3ab-3e48ccbe5794/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-12.png)
 
 3.2 - Aguardar o job terminar para fazer a verificação da atividade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4784f7cc-6b38-4d08-be31-75e3322a7ab7/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-13.png)
 
 # Tarefa 3: execute um job simples com o Dataprep
 
