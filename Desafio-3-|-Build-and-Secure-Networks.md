@@ -1,7 +1,3 @@
-Roteiro criado por: **Roberto de Souza**
-
-Testado em sala de aula
-
 Link da Quest: [https://www.cloudskillsboost.google/quests/128](https://www.cloudskillsboost.google/quests/128)
 
 Link do desafio final: [https://www.cloudskillsboost.google/focuses/12068](https://www.cloudskillsboost.google/focuses/12068)
