@@ -95,9 +95,7 @@ hdfs dfs -cp gs://cloud-training/gsp323/data.txt /data.txt
 
 3.1 - Preencher com os dados fornecidos para gerar o job. Clicar em Submit ao final.
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-11.png)
-
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-12.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-11.png)  ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-12.png)
 
 3.2 - Aguardar o job terminar para fazer a verificação da atividade
 
