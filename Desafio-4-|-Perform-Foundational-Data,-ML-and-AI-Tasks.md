@@ -115,63 +115,63 @@ Você já importou arquivos de dados com o Dataprep e os transformou para gerar 
 
 Estrutura do arquivo `gs://cloud-training/gsp323/runs.csv`:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/24203107-31a6-48ba-a9b8-d4035a275e17/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-1.png)
 
 1 - Abrir o Dataprep e clicar em Import from Cloud Storage
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/82e169af-912f-48b2-bb4d-152c3ea43895/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-2.png)
 
 1.1 Clicar em Cloud Storage para selecionar o bucket
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/de016898-a695-4a59-a90d-6255afa73fb9/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-3.png)
 
 1.2 - Pesquisar pelo bucket fornecido e cliclar em Go
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/be695da3-11ee-4b08-b1ca-9f63ad2a4ff7/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-4.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f95a7f00-2e6d-4337-8882-87692e59c4ec/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-5.png)
 
 2 - Clique 2x em Recipe para preparar os dados conforme pedido. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ad7f3a40-f01e-4613-9ed0-d4b98ee3c53d/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-6.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eda35fa3-6a5a-4ac7-9fbb-8898a27b3eb6/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-7.png)
 
 2.1 - Clicar na coluna 10 e no painel direito clicar com o botão direito do mouse na classificação FAILURE e escolher a opção “Delete rows with selected values”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2e31a4e7-cc97-479d-bdd5-d71c66f767ec/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-8.png)
 
 2.3 - Clicar com o botão direito na coluna 9 e navegar até o item “Filter rows”>“On comumm values”>”Contains”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f1b9811b-d768-4052-9fea-3ceaee203c70/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-9.png)
 
 2.4 - Na tela a direita colocar o padrão para filtragem conforme dado na atividade e clicar em Add para remover todos os registros que atendem a esse filtro.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/70aeaf80-53da-4dab-9adf-83b98783882d/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-10.png)
 
 3 - Clicar com o botão direito em cada coluna, escolher a opção “Rename” e no painel à direita renomear de acordo com o dado abaixo
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe0089cb-3b2c-4603-8cc0-1b5a8c4a9d7f/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-11.png)
 
 3.1 - No final, no painel a direita mostra todos os passos feitos até agora
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e14dcb7b-942f-4966-aceb-608256bee465/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-12.png)
 
 3.2 - Clicar em Run para rodar o job
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c33a452c-4cc9-4ad6-9589-630e28f6bdf7/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-13.png)
 
 3.3 - Clicar em Run novamente, no canto inferior direito
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/212ba570-1f34-40aa-837c-054383bd143d/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-14.png)
 
 3.4 - Aguardar o job finalizar para verificar a atividade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b91c9262-47c7-4364-8d6d-0ee6cd9f4609/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-15.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a51350b4-ae51-4840-b267-8e6510b7220b/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-16.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9c6418f5-07fb-43bc-ac08-deca470336cf/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-17.png)
 
 # Tarefa 4: IA
 
