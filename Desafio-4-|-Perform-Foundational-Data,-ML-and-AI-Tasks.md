@@ -181,21 +181,21 @@ Conclua uma das tarefas a seguir.
 
 1 - Criar uma chave de API para usar na chamada do Cloud Speech. Clicar em Credentials
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/af68042d-b906-4e46-9c87-fdb0fa2bcc0b/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-1.png)
 
 1.1 - Clicar em Create Credentials e escolher a opção API Key.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9fe626cd-4dfe-439e-a634-d3856ce5bfbf/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-2.png)
 
 1.2 - Copiar a chave criada
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/74239ca1-bd19-472b-b53b-ea01e23b4f57/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-3.png)
 
 2 - Fazer login SSH na máquina provisionada pela atividade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/abc84494-2b13-484a-901b-927965e09110/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-4.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f69f11ff-1c30-4ade-9831-2580054c6019/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-5.png)
 
 2.1 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo
 
@@ -205,7 +205,7 @@ Conclua uma das tarefas a seguir.
 export API_KEY=**MINHA_CHAVE_DE_API_CRIADA**
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/481a62db-7ec5-47af-a559-4f4a82f548c6/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-6.png)
 
 2.2 - Crie um arquivo `request.json`na linha de comando SSH. Ele será usado para criar sua solicitação à API Speech.
 
@@ -233,7 +233,7 @@ sudo nano request.json
 }
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3454cddc-8eb1-40f2-9176-60e3ac67f021/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-7.png)
 
 3 - Faça a chamada da API com o seguinte comando no shell do linux.
 
@@ -244,7 +244,7 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 
 3.1 - Deve aparecer o seguinte retorno
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d3954774-8c4b-452c-acda-66dd8ca45dc9/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-8.png)
 
 3.2 Execute o comando novamente, agora salvando o conteúdo no arquivo result.json
 
@@ -253,15 +253,15 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 "https://speech.googleapis.com/v1/speech:recognize?key=${API_KEY}" > result.json
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0afcc666-8daa-4d18-810b-4b37bd9556e0/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-9.png)
 
 4 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e08ef003-2b01-4ced-8226-6bd8561ffae8/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-10.png)
 
 4.1 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5d2cc7b-1933-4056-bb29-633a8d20fd88/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-11.png)
 
 5 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o seu, ****e execute no shell da VM.
 
@@ -269,8 +269,8 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result**
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d082f43-b075-4b87-9740-97054f15cdd2/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-12.png)
 
 6 - Verifique a atividade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb34eebf-cca9-4023-b74c-c9fbfc1483b1/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-13.png)
