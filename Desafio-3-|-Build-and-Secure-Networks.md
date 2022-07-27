@@ -22,14 +22,14 @@ tela
 - EM NETWORK SELECIONE A NETWORK QUE APARECER (NO MEU FOI O ACME-VPC)
 - EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME DESCRITO NA IMAGEM ABAIXO
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a530e39-ff47-4f7e-a38c-6d9f5f3fffa2/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
 [[CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e ABRA EM UMA NOVA JANELA PQ VOCÊ VAI
 PRECISAR DE UMA INFORMAÇÃO QUE ESTÁ NESSA PÁGINA
 
 AGORA VOCÊ COPIA O IP QUE ESTÁ NA PÁGINA QUE VC ABRIU ANTERIORMENTE
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e3cd7ea-699d-4437-a047-c0efe0512ab6/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
 
 - NO CAMPO Source IPv4 ranges COLE O IP QUE VC COPIOU ANTERIORMENTE
 - EM PROTOCOLS AND PORTS HABILITE TCP E COLOQUE A PORTA 22 CONFORME ELE PEDE NO
@@ -48,7 +48,7 @@ LAB.
 - NETWORK SELECIONE A QUE ESTIVER DISPONÍVEL (A MINHA FOI ACME-VPC)
 - EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME IMAGEM ABAIXO
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa43dc7c-bab5-41c6-8852-d2e0d75f947e/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t4-1.png)
 
 - EM SOURCE IPV4 RANGES COLOQUE O IP **0.0.0.0/0**
 - HABILITE O TCP E COLOQUEI 80 NA PORTA CONFORME PEDIU NO LAB.
@@ -65,7 +65,7 @@ CAMINHO:  **COMPUTE ENGINE > VM MACHINE**
 - NETWORK SELECIONE A QUE ESTIVER DISPONÍVEL (A MINHA FOI ACME-VPC)
 - EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME IMAGEM ABAIXO
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5e180564-e38b-493e-8994-8346c4508360/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t5-1.png)
 
 - NO MENU AO LADO VA EM VPC NETWORKS E ABRA EM NOVA JANELA PARA PEGAR O IP DA
 VPC
@@ -78,7 +78,7 @@ VPC
 VÁ EM **COMPUTE ENGINE > VM MACHINE**
 - E CLIQUE PARA CONECTAR VIA SSH NA VM BASTION.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2ac4620f-7e3d-4a0b-ab01-f2c901795fde/Untitled.png)
+![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t6-1.png)
 
 NA TELA SSH COLOQUE O COMANDO:
 
