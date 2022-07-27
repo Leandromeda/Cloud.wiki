@@ -1,2 +1,1 @@
-**Desenvolvido por: Celso Giusti, Leandro Gaudio e Rafael Massao.**
-***
+<b>Desenvolvido pelos professores:</b> [Celso Giusti](https://github.com/CelsoGR/) | [Leandro Gaudio](https://github.com/Leandromeda/) | [Rafael Massao](https://github.com/Massao_JapaNice/)
