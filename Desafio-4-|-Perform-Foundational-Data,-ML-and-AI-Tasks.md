@@ -1,7 +1,3 @@
-Roteiro criado por: **Roberto de Souza e Lucas Salomão**
-
-Testado em sala de aula
-
 Link da Quest: [https://www.cloudskillsboost.google/quests/117](https://www.cloudskillsboost.google/quests/117)
 
 Link do desafio final: [https://www.cloudskillsboost.google/focuses/11044?parent=catalog](https://www.cloudskillsboost.google/focuses/11044?parent=catalog&utm_source=qwiklabs&utm_campaign=skillbadge&utm_medium=lp)
