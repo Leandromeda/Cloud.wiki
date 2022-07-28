@@ -1,6 +1,6 @@
 Link da Quest:
 
-[[Explore Machine Learning Models with Explainable AI | Google Cloud Skills Boost](https://www.cloudskillsboost.google/quests/126)](https://www.cloudskillsboost.google/quests/126)
+[https://www.cloudskillsboost.google/quests/126)](https://www.cloudskillsboost.google/quests/126)
 
 ## Crie um Bucket
 
