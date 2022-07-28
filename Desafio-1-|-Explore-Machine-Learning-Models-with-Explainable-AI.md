@@ -2,10 +2,6 @@ Link da Quest:
 
 [[Explore Machine Learning Models with Explainable AI | Google Cloud Skills Boost](https://www.cloudskillsboost.google/quests/126)](https://www.cloudskillsboost.google/quests/126)
 
-Roteiro criado por: **Luiz Claudio Chiavini** e **Marcos Vinícius de Araújo Souza**
-
-Testado e validado em sala de aula
-
 ## Crie um Bucket
 
 - Crie um Bucket com o seu Project ID do quicklabs, na região central (Iowa)
