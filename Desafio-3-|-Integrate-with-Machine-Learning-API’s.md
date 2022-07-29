@@ -1,12 +1,8 @@
-Roteiro criado por: **Cainã** e **Marcos Vinícius**
-
-Testado em sala de aula 
-
 Link da Quest:
 
-[[Integrate with Machine Learning APIs | Google Cloud Skills Boost](https://www.cloudskillsboost.google/quests/136)](https://www.cloudskillsboost.google/quests/136)
+[https://www.cloudskillsboost.google/quests/136](https://www.cloudskillsboost.google/quests/136)
 
-**IMPORTANTE**: Os testes não funcionaram quando o idioma de tradução do lab cai em **Francês**, os testes foram concluídos com sucesso apenas nos idiomas **Inglês** e **Japonês**
+**IMPORTANTE**: Reinicie o lab se o idioma de tradução cair em **Francês**, o laboratório só é concluído com sucesso nos idiomas **Inglês** e **Japonês**.
 
 ## Tarefa 1: ****configure uma conta de serviço para acessar as APIs de machine learning, o BigQuery e o Cloud Storage****
 
@@ -63,13 +59,12 @@ export GOOGLE_APPLICATION_CREDENTIALS=${PWD}/sa-key.json
 
 Abrir o editor do PowerShell (OPEN EDITOR)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dce03a0d-354e-4d60-9578-87a13c9f175c/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d5357416-c9ed-4d80-8b5e-59f15fac3d1c/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781087-d6966ca2-2b3d-4e83-a941-4d3ae25905c1.png)
+![image](https://user-images.githubusercontent.com/105340567/181781115-52a4dc0d-01c0-406b-9743-e1f6253db1b0.png)
 
 Encontrar o arquivo [analyze-images-v2.py](http://analyze-images-v2.py/) no Explorer.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4cee994a-be50-4107-8e0e-9cd40d5ef16d/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781172-364f150d-6eb2-4185-ab50-2f7b18a42191.png)
 
 SUBSTITUIR TUDO PELO CÓDIGO ABAIXO:
 
@@ -179,15 +174,15 @@ assert errors == []
 
 ATENÇÃO! Realizar a modificação no local indicado do código acima usando a variável  `Locale` fornecida em seu LAB!
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/80cc7130-181a-4b2b-a604-0ee1740d7f0d/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781347-d1260f81-c589-4dc6-bfc0-b8813f196e62.png)
 
 Salvar o script: FILE>SAVE ALL
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/58fd76bf-56d4-4487-86b4-1e2c134be1dc/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781406-b46f0fa0-532e-4a58-a2a6-45a092849cfe.png)
 
 Voltar para o terminal do powershell:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/94b3cd40-093a-4160-b710-e6681c0897dd/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781464-461ac22b-f7b7-446f-9774-bfcd3f026c0f.png)
 
 Executar o script python pelo powershell:
 
@@ -203,7 +198,7 @@ Abrir o BIGQUERY
 Navegar até o SEU_PROJETO>IMAGE_CLASSIFICATION_DATASET>IMAGE_TEXT_DETAIL
 Abrir uma QUERY em uma nova aba.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e644230a-61b9-4a55-9e5a-3c304eaac39d/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781512-41905fec-46c5-4f17-9c9e-ce9150b5aee5.png)
 
 Executar a QUERY abaixo (RUN):
 
@@ -213,5 +208,4 @@ as lcount FROM image_classification_dataset.image_text_detail
 GROUP BY locale 
 ORDER BY lcount DESC
 ```
-
-**FIM** 🙂
+- Verifique seu progresso.
