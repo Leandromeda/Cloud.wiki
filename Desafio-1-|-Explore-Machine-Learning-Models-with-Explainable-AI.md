@@ -50,7 +50,7 @@ Link da Quest:
     
 
 - Execute o código até a etapa onde ele pede o segundo modelo (**Train your second model on the limited dataset**)    
-- Abaixo dos comentários, coloque o seguinte trecho:
+- Novamente, abaixo dos comentários iniciados por **#**, adicione o código do treino a seguir:
     
     ```python
     limited_model = Sequential()
@@ -60,12 +60,7 @@ Link da Quest:
     limited_model.add(layers.Dense(1, activation='sigmoid'))
     limited_model.compile(loss='mean_squared_error', optimizer='adam', metrics=['accuracy'])
     limited_model.fit(limited_train_data, limited_train_labels, epochs=10, batch_size=2048, validation_split=0.1)
-    ```
-    
-- Ficando assim:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/72c2598e-db74-45f4-b850-7584efbcca47/Untitled.png)
-    
+    ```    
 - Execute os blocos e quando chegar na etapa abaixo, substitua as informações do seu ID de Projeto e Bucket:
     
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/73ee2440-ef7e-4bc2-85bc-8f495ff11bd8/Untitled.png)
@@ -91,9 +86,7 @@ Link da Quest:
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e2ddaaa2-feae-475d-9b3d-7818f5ae2cea/Untitled.png)
     
 - Não execute ainda, mantenha a página aberta e siga as próximas etapas.
-- Verifique seu progresso:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/44821da7-d8fe-4b1c-97e1-9898e1a64c3a/Untitled.png)
+- Verifique seu progresso.
     
 
 ## ****Implante os modelos na AI Platform****
