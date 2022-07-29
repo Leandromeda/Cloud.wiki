@@ -7,15 +7,12 @@ Link da Quest:
 - Crie um Bucket com o seu Project ID do quicklabs, na região central (Iowa)
 - Depois vá em notebooks (ai platform > view notebooks instances)
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1ecbdba7-602a-4496-8dc5-3b9870ff4bda/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181776203-eebe2fe5-85ef-49a7-b39a-b8b5e4f28565.png)
     
 - Crie um novo notebook, com as especificações descritas em seu desafio
 - Após a criação, abra seu **JupterLab**
-- Finalize esta etapa:
+- Verifique seu progresso.
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bd857532-a2b6-4ee7-8b4b-e32d144659c5/Untitled.png)
-    
-
 ## ****Faça o download do Challenge Notebook****
 
 - Em seu JupterLab, abra o terminal e clone o repositório:
@@ -46,7 +43,7 @@ Link da Quest:
     
 - Seu bloco de código deverá ficar assim:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/462e6149-855f-4c2e-9f2a-b21a9cf5490a/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181776537-d2837a38-bea2-4b96-bbc3-d222550953e3.png)
     
 
 - Execute o código até a etapa onde ele pede o segundo modelo (**Train your second model on the limited dataset**)    
@@ -79,9 +76,9 @@ Link da Quest:
     
 - Ficando:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e2ddaaa2-feae-475d-9b3d-7818f5ae2cea/Untitled.png)
-    
-- Não execute ainda, mantenha a página aberta e siga as próximas etapas.
+![image](https://user-images.githubusercontent.com/105340567/181776672-5d781c3a-5013-46e0-8996-d49d52da83aa.png)
+
+- Não execute ainda, mantenha a página aberta e siga as próximas etapas;
 - Verifique seu progresso.
     
 
@@ -89,34 +86,34 @@ Link da Quest:
 
 - Vá em Models:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1670fded-6756-42c2-be5a-c68f8632d6a6/Untitled.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181776755-1aec2503-b582-47b4-bfa9-3ac134732377.png)
+
 - Depois crie um novo modelo:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6f755a1e-8cdf-4cb7-b528-3ee48431ba27/Untitled.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181776802-829d6440-adea-4c23-a215-946c12f36a2d.png)
+
 - Em Model Name, coloque o nome que está pedindo no seu lab:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4dd0a7f4-6b18-4048-bb05-34a7410ad5e2/Untitled.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181776887-92a787b1-4ab3-4869-b9ac-fb3918c98884.png)
+
     - Aqui:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a8c7c0bc-7b43-4197-87af-77d53f74450d/Untitled.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181776923-465372c8-bd0e-4964-8dd4-b9e67e044d0e.png)
+ 
 - Cole o nome do modelo e vá em **CREATE**
 
 - Depois de criado, clique no nome do modelo e vá em **NEW VERSION**
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9b8c698-41e3-4805-9a5d-97c0b65c1f4f/Untitled.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181777026-aa78277e-ff4e-4803-a14f-87acb931184a.png)
+
 - Coloque as informações solicitadas no seu lab:
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6e8614e6-2505-42c7-aec7-df9cb453c583/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181777114-07130ee9-d3f2-4aa2-9d92-8cfe4954a047.png)
+
+![image](https://user-images.githubusercontent.com/105340567/181777140-fd325f3b-3710-49f3-ad1d-c897a7ae96c1.png)
+
+- Aguarde o término da criação;
+- Enquanto isso, duplique a guia atual e repita o processo de criação do modelo para criar o **modelo Limited** de seu laboratório;
+- Após os 2 modelos estarem criados, com suas respectivas versões, execute o último bloco de código do Jupter Lab e finalize o laboratório.
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe3ecbdd-8c21-442b-ac4b-3045ee4a3b78/Untitled.png)
-    
-- Aguarde o término da criação:
-- Enquanto isso, duplique a guia atual e repita o processo de criação do modelo para criar o modelo Limited de seu lab.
-- Após os 2 modelos estarem criados, com suas respectivas versões, execute o último bloco de código do jupter lab e finalize o laboratório.
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/500c6e14-721b-41b3-8b52-bbf2a01cc148/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181777316-528fb6d9-3417-4136-8872-e671cab6e51f.png)
