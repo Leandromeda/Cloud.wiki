@@ -1,6 +1,6 @@
 Link da Quest:
 
-[[Automate Interactions with Contact Center AI | Google Cloud Skills Boost](https://www.cloudskillsboost.google/quests/127)](https://www.cloudskillsboost.google/quests/127)
+[https://www.cloudskillsboost.google/quests/127](https://www.cloudskillsboost.google/quests/127)
 
 ### Execute o código abaixo para clonar o repositório do GITHUB
 
@@ -18,7 +18,7 @@ E ja abra o repositório em uma janela do navegador pois você vai precisar aces
 
 Crie um bucket regional do Cloud Storage `Nome indicado no seu lab` em `Região indicada no seu lab.`
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fa2b87d2-c072-48e1-a289-b848f0a8931c/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181781976-95039b6a-68b1-49a6-af8d-4d24bc94f23e.png)
 
 ### ****Tarefa 2: crie uma função do Cloud****
 
@@ -26,34 +26,32 @@ Crie um bucket regional do Cloud Storage `Nome indicado no seu lab` em `Regiã
 
 ### O nome é o indicado no seu lab
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02201f1d-c370-42d7-a1bd-04e8bbb68fd5/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782257-8fda15a0-a663-4489-81fe-aaa84585816d.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84f60a08-b2f8-4b19-b8c1-664ce3af6379/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782318-92891a3b-4fdb-428b-82e7-a828ec6418b6.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e890a822-ec78-4453-8d08-b27207f975b6/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782348-ecdd2279-2914-4e4e-aa01-d586e8f6c4f1.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b8025322-f8b7-4552-8d0b-6938c9152170/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/90c17c66-77d1-4ec2-9731-829791ae39cf/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782425-35a4dace-15d6-4037-a279-40b66985624c.png)
 
 ### ****Tarefa 3: crie um conjunto de dados do BigQuery****
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/71ce1ffe-e071-4dc3-a73b-8dc1e926d13a/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782793-a5a07571-5fc2-41cc-8b94-6b2189d9b4c2.png)
 
 ### Crie um dataset com o nome indicado no seu lab
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/03b1e63b-aa6f-4878-8cf7-14a5402f2823/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782580-396ccaef-3553-497d-a999-0f4fade8542a.png)
 
 ### ****Tarefa 4: crie um tópico do Cloud Pub/Sub
 Use o nome sugerido no seu lab****
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f507ee9c-25a0-4325-bf46-8a60eb1e467e/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181782621-7393b310-bc8b-4839-9ab0-a9a9a7253c22.png)
 
 ### ****Tarefa 5: crie um bucket do Cloud Storage para preparo do conteúdo****
 
 ### Nessa etapa vc vai criar o bucket com o nome sugerido e criar uma pasta com o nome sugerido também (DFaudio-**)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/db69c1ed-7f0d-41a6-a69f-cc7aae52dbdb/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181783007-6e2cee02-b426-4ca2-85ed-76c3320129cd.png)
 
 ### ****Tarefa 6: implante um pipeline do Cloud Dataflow****
 
@@ -98,13 +96,13 @@ python3 saflongrunjobdataflow.py --project=$PROJECT_ID --input_topic=projects/$P
 
 Erro de exemplo:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d1d6c4c-e620-4cc3-aa5b-31a04479092c/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181783092-0f88ac80-7356-4247-b3a3-02b4ab57fe9e.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5b257e75-60b0-4dbb-8c2d-7719e8c24538/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181783127-6c24b700-571a-482d-9145-46fc6deb00a8.png)
 
 Exemplo correto:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d46257af-f4e1-4f03-92f1-d6bfbf75a8d3/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181783164-3c2c90c6-89c2-4e9f-8b01-1ad45b0c4d35.png)
 
 ### ****Tarefa 7: faça upload dos arquivos de áudio de amostra para processamento****
 
@@ -128,7 +126,7 @@ Aguarde um tempo para fazer o check dessa tarefa, normalmente demora um tempo me
 
 Entre no BigQuery > saf_*** > transcript e clique nos 3 pontinhos e clique em Query
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2142524c-e517-44a6-ada4-3711e3bce9cc/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181784806-3deff1c4-61c2-4a81-98b4-0c8a719d1b75.png)
 
 Clique em More > Query Setting e vai abrir o conteúdo da imagem abaixo.
 
@@ -138,36 +136,34 @@ Em Dataset digite o nome do seu dataset criado e selecione o endereço completo
 
 Em Table Id coloque o nome que quiser no meu caso só coloquei cópia e clique em **SAVE.**
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8166ae96-5f7d-426f-8276-6c258c922de3/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181784869-3a296586-0363-42f6-b338-5a1866d25fb7.png)
 
 Agora coloque um ***** entre o SELECT FROM e apague o LIMIT 1000
 
 Clique em **RUN** 🏃🏻‍♂️
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2b4a332-7fa0-44dc-a2b5-da134a8cd332/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181784926-9c9cfc7a-b513-40d4-b02d-d516d6b81689.png)
 
 Quando finalizar ele vai criar a tabela ao lado com o nome que você inseriu.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d78b24f7-7790-4704-94ac-e349b9c88dda/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181784981-75303b0c-f568-49cc-a64f-96f36b628e88.png)
 
 Selecione a tabela que acabou de criar e vá em EXPORT > Scan with DLP
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/128329d6-9ed9-4c6c-8e34-cf6661cde9c8/Untitled.png)
-
-s
+![image](https://user-images.githubusercontent.com/105340567/181785181-8f8ec947-ee9b-45f0-9afa-d755895abaf7.png)
 
 CLIQUE EM LEAVE NA TELA QUE APARECER
 
 Preencha o Job ID colocando um nome de sua preferência
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d33ceb9e-2ffe-4f0c-8053-59be054621a9/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181785272-eec8d871-c642-4757-b9ba-c0730e67a7bd.png)
 
 Clique em Create e na tela que aparecer em CONFIRM CREATE
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3b3dcc11-2031-4b77-9113-733ce0852cba/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181785308-4ab57918-ab20-4ff1-afcb-dc4da95e5814.png)
 
 Nesse ponto ele demora um pouco para terminar
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5af314a6-8764-4d0a-858b-0ba5e2a16067/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181785337-f378f16a-ed74-4808-8a5f-750421ad1c28.png)
 
-Quando terminar e ficar DONE espere uns 3 minutos para dar o check
+- Quando a mensagem **DONE** for apresentada, espere cerca de 3 minutos e verifique seu progresso.
