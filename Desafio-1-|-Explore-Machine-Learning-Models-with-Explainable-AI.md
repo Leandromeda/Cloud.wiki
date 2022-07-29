@@ -32,11 +32,7 @@ Link da Quest:
 
 ## ****Crie e treine seus modelos****
 
-- Crie o treino abaixo dos comentários em:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/866b12b6-1c95-45a9-8d1e-048cea5db8dd/Untitled.png)
-    
-- Adicione o seguinte código:
+- Abaixo dos comentários iniciados por **#**, adicione o código do treino a seguir:
     
     ```python
     model = Sequential()
@@ -53,10 +49,7 @@ Link da Quest:
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/462e6149-855f-4c2e-9f2a-b21a9cf5490a/Untitled.png)
     
 
-- Execute o código até a etapa onde ele pede o segundo modelo:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0873775-505b-4adb-89f7-a995649f66d0/Untitled.png)
-    
+- Execute o código até a etapa onde ele pede o segundo modelo (**Train your second model on the limited dataset**)    
 - Abaixo dos comentários, coloque o seguinte trecho:
     
     ```python
