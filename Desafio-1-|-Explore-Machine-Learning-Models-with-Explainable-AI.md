@@ -61,13 +61,9 @@ Link da Quest:
     limited_model.compile(loss='mean_squared_error', optimizer='adam', metrics=['accuracy'])
     limited_model.fit(limited_train_data, limited_train_labels, epochs=10, batch_size=2048, validation_split=0.1)
     ```    
-- Execute os blocos e quando chegar na etapa abaixo, substitua as informações do seu ID de Projeto e Bucket:
+- Execute os blocos até a etapa "**Deploy your models to the API Platform**", substitua as informações do seu ID de Projeto (**GCP_PROJECT**) e bucket (**MODEL_BUCKET**) com as informações do seu laboratório;
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/73ee2440-ef7e-4bc2-85bc-8f495ff11bd8/Untitled.png)
-    
-- Execute os comandos e quando chegar na etapa abaixo complete com o código a seguir:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/27c45cb5-f7d5-425e-8716-2deb4dcf7162/Untitled.png)
+- Execute os comandos e, quando chegar na etapa "**Using the What-if Tool to interpret your model**" complete com o código a seguir logo após o comentário **##Add WitConfigBuilder code here**:
     
     ```python
     config_builder = (WitConfigBuilder(
