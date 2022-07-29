@@ -9,10 +9,7 @@ Link da Quest:
     
     ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1ecbdba7-602a-4496-8dc5-3b9870ff4bda/Untitled.png)
     
-- Crie um novo notebook, com as especificações descritas em seu desafio:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/084a5c02-98ab-4b66-aacf-4d9c4593e2ff/Untitled.png)
-    
+- Crie um novo notebook, com as especificações descritas em seu desafio
 - Após a criação, abra seu **JupterLab**
 - Finalize esta etapa:
     
@@ -27,19 +24,10 @@ Link da Quest:
     git clone https://github.com/GoogleCloudPlatform/training-data-analyst
     ```
     
-- Acesse a pasta e arquivo citados:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5dddf5ab-45c4-4bdb-9934-84e619d212ed/Untitled.png)
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e7713eb2-d000-42bf-a523-4597a13562db/Untitled.png)
-    
-- Rode os blocos de código até esta etapa:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7571a87b-5cf9-4075-bb88-3248bb753af3/Untitled.png)
-    
-- Verifique seu progresso:
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/130894ea-dd92-43a9-bb53-b48a9305f260/Untitled.png)
+- Acesse a pasta **training-data-analyst-/quests/dei**
+- Abra o arquivo do notebook **what-if-tool-challenge.ipynb**
+- Rode os blocos de códigos até a etapa "**Create and train your TensorFlow models**"
+- Verifique seu progresso.
     
 
 ## ****Crie e treine seus modelos****
