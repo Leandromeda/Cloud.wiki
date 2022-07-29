@@ -1,5 +1,3 @@
-Roteiro criado por **Marcos Vinicius**
-
 Link da quest: [https://www.cloudskillsboost.google/quests/146](https://www.cloudskillsboost.google/quests/146)
 
 ## Tarefa 1: ****crie um conjunto de dados para armazenar os modelos de machine learning****
@@ -14,11 +12,11 @@ Ou no console:
 
 1. No painel esquerdo, na seção **Explorer**, clique no ícone **Visualizar ações** ao lado do nome do projeto (começa com qwiklabs-gcp-...) e clique em **Create dataset**.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4d4f3edc-f996-4f14-982f-619c4bb64b09/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181780259-b6eacc18-c48c-4c17-9355-f4fa0116ad10.png)
 
 1. Dê um nome para o **DATASET**:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ab4fc168-68fd-4d06-a39e-bc7367e3f55c/Untitled.png)
+![image](https://user-images.githubusercontent.com/105340567/181780302-663bc7fb-a1d0-4d4d-b41b-79ca563fc4fb.png)
 
 1. Clique em **CREATE DATASET**.
 
@@ -154,5 +152,4 @@ WHERE
   AND subscriber_type = 'Single Trip'
   AND start_station_name = '21st & Speedway @PCL'))
 ```
-
-# FIM 🙂
+- Verifique seu progresso.
