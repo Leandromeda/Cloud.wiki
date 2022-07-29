@@ -7,8 +7,8 @@ Link da Quest:
 - Crie um Bucket com o seu Project ID do quicklabs, na região central (Iowa)
 - Depois vá em notebooks (ai platform > view notebooks instances)
     
-![image](https://user-images.githubusercontent.com/105340567/181776203-eebe2fe5-85ef-49a7-b39a-b8b5e4f28565.png)
-    
+![image](https://user-images.githubusercontent.com/105340567/181777528-3f79f352-d6e4-40bf-b496-ee602d7fea73.png)
+ 
 - Crie um novo notebook, com as especificações descritas em seu desafio
 - Após a criação, abra seu **JupterLab**
 - Verifique seu progresso.
