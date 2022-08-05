@@ -33,7 +33,7 @@ gcloud container clusters get-credentials *cluster1*
 ``` 
 
 ``` shell
-kubectl create deployment hello-server --image=[[gcr.io/google-samples/hello-app:2.0](http://gcr.io/google-samples/hello-app:2.0)](http://gcr.io/google-samples/hello-app:2.0)
+kubectl create deployment hello-server --image=gcr.io/google-samples/hello-app:2.0
 ```
 
 • expor o app na porta **XXXX**.
