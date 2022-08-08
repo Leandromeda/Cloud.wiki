@@ -12,24 +12,26 @@ Link da Quest:
 
 Criar uma VM
 
-- Dê o nome **`nucleus-jumphost-137`** à instância.
-- Use um tipo de máquina *f1-micro*.
-- Use o tipo de imagem padrão (Debian Linux).
+- Em **Compute Engenie**, crie uma nova VM;
+- Dê o nome **`nucleus-jumphost-137`** à instância;
+- Use um tipo de máquina *f1-micro* (série **N1**);
+- Use o tipo de imagem padrão (Debian Linux) - já estará com essa imagem.
 
 ## ****Tarefa 2: crie um cluster de serviço do Kubernetes****
 
-• criar um cluster na zona us-east1-b para hospedar o serviço;
+• Primeiro crie um cluster pelo console na zona us-east1-b para hospedar o serviço com o nome **cluster-1**;
+
 ``` shell
 gcloud config set compute/zone  *us-east1-b*
 ```
 ``` shell
-gcloud container clusters create *cluster1*
+gcloud container clusters create cluster-1
 ```
 
 • usar o contêiner "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como um marcador de posição que será substituído pelo trabalho da equipe mais tarde;
 
 ``` shell
-gcloud container clusters get-credentials *cluster1*
+gcloud container clusters get-credentials cluster-1
 ``` 
 
 ``` shell
