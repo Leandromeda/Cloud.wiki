@@ -19,10 +19,10 @@ Criar uma VM
 
 ## ****Tarefa 2: crie um cluster de serviço do Kubernetes****
 
-• Primeiro crie um cluster pelo console (**Kubernetes Engine>Clusters**) na zona us-east1-b para hospedar o serviço com o nome **cluster-1**;
+• Primeiro crie um cluster pelo console (**Kubernetes Engine -> Clusters**) na zona us-east1-b para hospedar o serviço com o nome **cluster-1**;
 
 ``` shell
-gcloud config set compute/zone  us-east1-b
+gcloud config set compute/zone us-east1-b
 ```
 ``` shell
 gcloud container clusters create cluster-1 --zone:us-east1-b
@@ -45,10 +45,12 @@ kubectl expose deployment hello-server --type=LoadBalancer --port *8083*
 ```
 ## ****Tarefa 3: configure um balanceador de carga HTTP****
 
-- Rodar Script do começo dessa etapa
-    
-    
-- Crie um modelo de instância.
+- Rodar **script** do começo dessa etapa presente no laboratório.
+
+Algo como:
+![image](https://user-images.githubusercontent.com/105340567/183540063-05109634-3018-4a2a-8267-1e8c4c540672.png)
+      
+- Crie um modelo de instância com a linha de comando:
     
     ```jsx
     gcloud compute instance-templates create web-server-template \
@@ -58,7 +60,7 @@ kubectl expose deployment hello-server --type=LoadBalancer --port *8083*
               --region us-east1
     ```
     
-- Crie um pool de destino.
+- Crie um pool de destino com a linha de comando:
     
     ```jsx
     gcloud compute instance-groups managed create web-server-group \
