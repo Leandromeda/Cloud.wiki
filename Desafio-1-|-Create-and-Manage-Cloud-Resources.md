@@ -45,10 +45,17 @@ kubectl expose deployment hello-server --type=LoadBalancer --port *8083*
 ```
 ## ****Tarefa 3: configure um balanceador de carga HTTP****
 
-- Rodar **script** do começo dessa etapa presente no laboratório.
+- Rodar **script** do começo dessa etapa presente no laboratório, disponível também a seguir:
 
-Algo como:
-![image](https://user-images.githubusercontent.com/105340567/183540063-05109634-3018-4a2a-8267-1e8c4c540672.png)
+``` shell
+cat << EOF > startup.sh
+#! /bin/bash
+apt-get update
+apt-get install -y nginx
+service nginx start
+sed -i -- 's/nginx/Google Cloud Platform - '"\$HOSTNAME"'/' /var/www/html/index.nginx-debian.html
+EOF
+```
       
 - Crie um modelo de instância com a linha de comando:
     
