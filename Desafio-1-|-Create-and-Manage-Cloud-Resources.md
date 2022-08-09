@@ -38,14 +38,14 @@ gcloud container clusters get-credentials cluster-1 --zone:us-east1-b
 kubectl create deployment hello-server --image=gcr.io/google-samples/hello-app:2.0
 ```
 
-• expor o app na porta **XXXX**.
+- Expor o app na porta **XXXX**.
 
 ``` shell
 kubectl expose deployment hello-server --type=LoadBalancer --port *8083*
 ```
 ## ****Tarefa 3: configure um balanceador de carga HTTP****
 
-- Rodar **script** do começo dessa etapa presente no laboratório, disponível também a seguir:
+- Execute o **script** do começo dessa etapa presente no laboratório, disponível também a seguir:
 
 ``` shell
 cat << EOF > startup.sh
