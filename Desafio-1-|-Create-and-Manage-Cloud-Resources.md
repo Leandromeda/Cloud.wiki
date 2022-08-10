@@ -13,7 +13,7 @@ Link da Quest:
 Criar uma VM
 
 - Em **Compute Engenie**, crie uma nova VM;
-- Dê o nome **`nucleus-jumphost-137`** à instância;
+- Dê o nome **`*nucleus-jumphost-137*`** à instância;
 - Use um tipo de máquina *f1-micro* (série **N1**);
 - Use o tipo de imagem padrão (Debian Linux) - já estará com essa imagem.
 
