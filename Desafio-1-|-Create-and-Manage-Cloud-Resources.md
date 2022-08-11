@@ -25,13 +25,13 @@ Criar uma VM
 gcloud config set compute/zone us-east1-b
 ```
 ``` shell
-gcloud container clusters create cluster-1 --zone:us-east1-b
+gcloud container clusters create cluster-1
 ```
 
 - Usar o contêiner "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como um marcador de posição que será substituído pelo trabalho da equipe mais tarde;
 
 ``` shell
-gcloud container clusters get-credentials cluster-1 --zone:us-east1-b
+gcloud container clusters get-credentials cluster-1
 ``` 
 
 ``` shell
