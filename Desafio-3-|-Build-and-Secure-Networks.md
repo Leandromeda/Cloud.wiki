@@ -25,7 +25,7 @@ tela
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
-- [CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar copiar o IP que está nessa página de documentação como segue na imagem:
+- [CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar copiar o IP (```35.235.240.0/20```) que está nessa página de documentação como segue na imagem:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
 
