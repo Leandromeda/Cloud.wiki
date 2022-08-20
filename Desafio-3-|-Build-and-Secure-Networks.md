@@ -25,11 +25,11 @@ tela
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
-[CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar do IP que está nessa página de documentação como segue na imagem:
+- [CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar copiar o IP que está nessa página de documentação como segue na imagem:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
 
-- NO CAMPO Source IPv4 ranges COLE O IP QUE VOCÊ COPIOU ANTERIORMENTE;
+- No campo "Source IPv4" ranges COLE O IP QUE VOCÊ COPIOU;
 - HABILITE TCP E COLOQUE A PORTA 22, conforme solicitado na tarefa;
 - CLIQUE EM CRIAR;
 - AGORA VOCÊ VAI TER QUE INSERIR ESSA MESMA REGRA DENTRO DA VM.
