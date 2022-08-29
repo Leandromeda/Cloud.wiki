@@ -59,9 +59,9 @@ Use os valores abaixo para executar um job do Dataproc.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-1.png)
 
-1 - Criar um cluster para o Dataproc. Clicar em Create Cluster.
+1 - Crie um cluster na Compute Engine para o Dataproc. Para isso, pesquise por Dataproc na barra de pesquisa. Ao criar o cluster em _Create Cluster_, selecione a opção demonstrada na imagem abaixo e clique em _Create_.
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-2.png)
+![image](https://user-images.githubusercontent.com/105340567/187313171-eaf3ed7a-e527-4cc6-ae28-1de11264ae5f.png)
 
 1.1 - Definir a região para a mesma fornecida no início. Não mexer no restante da configuração. Clicar em Create ao final e aguardar a criação e alocação das VM’s.
 
