@@ -134,7 +134,7 @@ EOF
     ```
     
     ```jsx
-    gcloud compute forwarding-rules create *accept-tcp-rule-980* \
+    gcloud compute forwarding-rules create fw-rule \
          --global \
          --target-http-proxy http-lb-proxy \
          --ports 80
@@ -144,5 +144,4 @@ EOF
     gcloud compute forwarding-rules list
     ```
     
-    **IMPORTANTE**: Aguarde a criação do balanceamento por volta de 7min antes de verificar a etapa 3
-
+    **IMPORTANTE**: Aguarde a criação do balanceamento por volta de 7 min antes de verificar a etapa 3.
