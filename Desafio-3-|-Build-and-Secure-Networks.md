@@ -20,7 +20,7 @@ tela
 **VPC NETWORK > FIREWALL**
 - Create a firewall rule;
 - Nome da regra: **regra1** (não há um nome pré-definido pelo laboratório);
-- Em network selecione a opção disponível (**ACME-VPC**);
+- Em **Network** selecione a opção disponível (**ACME-VPC**);
 - EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
@@ -40,7 +40,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 **VPC NETWORK > FIREWALL**
 - CREATE FIREWALL RULE
 - Nome da regra: **regra2** (não há um nome pré-definido pelo laboratório);
-- Em network selecione a opção disponível (**ACME-VPC**);
+- Em **Network** selecione a opção disponível (**ACME-VPC**);
 - EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t4-1.png)
@@ -57,7 +57,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 **VPC NETWORK > FIREWALL**
 - CREATE FIREWALL RULE;
 - Nome da regra: **regra3** (não há um nome pré-definido pelo laboratório);
-- Em network selecione a opção disponível (**ACME-VPC**);
+- Em **Network** selecione a opção disponível (**ACME-VPC**);
 - EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t5-1.png)
@@ -77,14 +77,14 @@ VÁ EM **COMPUTE ENGINE > VM MACHINE**
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t6-1.png)
 
-NA TELA SSH COLOQUE O COMANDO:
+No terminal do SSH execute o comando:
 
 ```jsx
 gcloud compute ssh juice-shop --internal-ip
 ```
 
-Com esse comando você acessa a máquina **juice-shop**
+Com esse comando você acessa a máquina **juice-shop**.
 
 - Conceda qualquer permissão solicitada teclando "Y" e enter;
-- Pressione enter 2 vezes quando solicitada uma senha para deixá-la vazia;
+- Pressione enter 2 vezes quando solicitada uma senha, deixando-a vazia;
 - Verifique a tarefa.
