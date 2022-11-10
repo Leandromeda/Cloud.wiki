@@ -25,19 +25,15 @@ tela
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
-- Copie o IP a seguir: ```35.235.240.0/20```, que está nessa página de documentação do serviço IAP como segue na imagem:
+- Copie o IP a seguir: ```35.235.240.0/20``` e cole no campo **Source IPv4** ranges;
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
+Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/using-tcp-forwarding) para permitir o acesso administrativo a instâncias de VM que não têm endereços IP externos ou que não permitem acesso direto pela Internet, conforme o link da documentação fornecido no laboratório.
 
-Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/using-tcp-forwarding) para permitir o acesso administrativo a instâncias de VM que não têm endereços IP externos ou que não permitem acesso direto pela Internet.
-
-- No campo "Source IPv4" ranges COLE O IP QUE VOCÊ COPIOU;
-- HABILITE TCP E COLOQUE A PORTA 22, conforme solicitado na tarefa;
+- Habilite o protocolo TCP utilizando a porta 22, conforme solicitado na tarefa;
 - CLIQUE EM CRIAR;
-- AGORA VOCÊ VAI TER QUE INSERIR ESSA MESMA REGRA DENTRO DA VM.
-**COMPUTE ENGINE > VM MACHINES**;
-- ABRA A VM BASTION E CLIQUE EM EDIT E NO CAMPO NETWORK TAGS, COLOQUE A MESMA;
-- TAG QUE VOCÊ UTILIZOU LÁ EM CIMA E CLIQUE EM SAVE.
+- Introduza a tag dessa regra em *Network Tags** ao editar a VM Bastion;
+- **COMPUTE ENGINE > VM MACHINES** - ABRA A VM BASTION E CLIQUE EM EDIT PARA TAL;
+- Salve a alteração e cheque seu progresso.
 
 ## Tarefa 4
 
