@@ -25,9 +25,11 @@ tela
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
-- [CLIQUE NO LINK SSH (TCP/22)](https://cloud.google.com/iap/docs/using-tcp-forwarding) do serviço IAP e abra em uma nova janela. Você vai precisar copiar o IP (```35.235.240.0/20```) que está nessa página de documentação como segue na imagem:
+- Copie o IP a seguir: ```35.235.240.0/20```, que está nessa página de documentação do serviço IAP como segue na imagem:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-2.png)
+
+Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Proxy (IAP)](https://cloud.google.com/iap/docs/using-tcp-forwarding) para permitir o acesso administrativo a instâncias de VM que não têm endereços IP externos ou que não permitem acesso direto pela Internet.
 
 - No campo "Source IPv4" ranges COLE O IP QUE VOCÊ COPIOU;
 - HABILITE TCP E COLOQUE A PORTA 22, conforme solicitado na tarefa;
@@ -64,10 +66,11 @@ tela
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t5-1.png)
 
-- No menu à esquerda, abra em uma nova guia a opção VPC NETWORKS para copiar o IP interno da
+- No menu à esquerda, abra em uma nova guia a opção VPC NETWORKS para copiar o **IP interno** da
 VPC solicitada pela tarefa, que contém **MGMT** em seu nome;
-- Habilite a porta TCP utilizando a porta 22 e CLIQUE EM CREATE;
-- AGORA VÁ NA VM **JUICE-SHOP** E ADICIONE A DA TAREFA;
+- Retorne à criação da regra e inclua o IP copiado em **Source IPV4**, habilitando o protocolo TCP e utilizando a porta 22
+- CLIQUE EM CREATE;
+- AGORA VÁ NA VM **JUICE-SHOP** E ADICIONE A TAG DA TAREFA À ELA EM NETWORK TAGS;
 - Ficarão 2 tags mesmo, porque você ESTÁ CONECTANDO UMA MÁQUINA NA OUTRA E DANDO PERMISSÃO;
 - Verifique a tarefa.
 
