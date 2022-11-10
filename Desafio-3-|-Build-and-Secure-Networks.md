@@ -5,13 +5,13 @@ Link do desafio final: [https://www.cloudskillsboost.google/focuses/12068](https
 ## Tarefa 1
 
 **VPC NETWORK > FIREWALL**
-- Delete a regra **open-access** presente no Firewall.
+- Delete a regra **open-access** presente no Firewall para prevenir o acesso público.
 
 ## Tarefa 2
 
 **COMPUTE ENGINE > VM´s**
 - Inicialize a máquina **bastion* clicando nos 3 pontinhos à direita, em seguida em Start/Resume;
-- Clique em **START** para incializá-la;
+- Clique em **START** para inicializá-la;
 - Verifique a tarefa.
 
 ## Tarefa 3
@@ -37,7 +37,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 ## Tarefa 4
 
 **VPC NETWORK > FIREWALL**
-- CREATE FIREWALL RULE
+- Create a firewall rule;
 - Nome da regra: **regra2** (não há um nome pré-definido pelo laboratório);
 - Em **Network** selecione a opção disponível (**ACME-VPC**);
 - EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
@@ -54,7 +54,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 ## Tarefa 5
 
 **VPC NETWORK > FIREWALL**
-- CREATE FIREWALL RULE;
+- Create a firewall rule;
 - Nome da regra: **regra3** (não há um nome pré-definido pelo laboratório);
 - Em **Network** selecione a opção disponível (**ACME-VPC**);
 - EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
