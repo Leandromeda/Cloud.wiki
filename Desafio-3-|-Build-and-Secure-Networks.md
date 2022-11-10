@@ -1,18 +1,17 @@
-Link da Quest: [https://www.cloudskillsboost.google/quests/128](https://www.cloudskillsboost.google/quests/128)
+Trilha: [https://www.cloudskillsboost.google/quests/128](https://www.cloudskillsboost.google/quests/128)
 
 Link do desafio final: [https://www.cloudskillsboost.google/focuses/12068](https://www.cloudskillsboost.google/focuses/12068)
 
 ## Tarefa 1
 
 **VPC NETWORK > FIREWALL**
-- Delete o firewall que está criado (o meu veio com o nome open-access)
+- Delete a regra **open-access** presente no Firewall.
 
 ## Tarefa 2
 
 **COMPUTE ENGINE > VM´s**
-- Ligue a Máquina bastion clicando no 3 pontinhos direita e clique em Start/Resume ao abrir a
-tela
-- Clique em START para incializá-a;
+- Inicialize a máquina **bastion* clicando nos 3 pontinhos à direita, em seguida em Start/Resume;
+- Clique em **START** para incializá-la;
 - Verifique a tarefa.
 
 ## Tarefa 3
@@ -46,7 +45,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t4-1.png)
 
 - EM SOURCE IPV4 RANGES COLOQUE O IP **0.0.0.0/0**;
-- HABILITE O TCP E COLOQUEI 80 NA PORTA CONFORME PEDIU NO LAB;
+- Habilite o protocolo TCP utilizando a porta 80, conforme solicitado;
 - CLIQUE EM CREATE.
 
 - AGORA VA NA VM **JUICE-SHOP** E ADICIONE A REGRA CRIADA À ELA EM:  **COMPUTE ENGINE > VM MACHINE**
