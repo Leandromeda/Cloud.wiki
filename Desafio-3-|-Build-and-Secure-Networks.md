@@ -19,9 +19,9 @@ tela
 
 **VPC NETWORK > FIREWALL**
 - Create a firewall rule;
-- No nome coloque um nome de sua escolha;
-- Em network selecione a network que aparecer (no meu foi o acme-vpc);
-- Em target tags é a tag que o lab te sugeriu conforme descrito na imagem abaixo.
+- Nome da regra: **regra1** (não há um nome pré-definido pelo laboratório);
+- Em network selecione a opção disponível (**ACME-VPC**);
+- EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t3-1.png)
 
@@ -41,9 +41,9 @@ tela
 
 **VPC NETWORK > FIREWALL**
 - CREATE FIREWALL RULE
-- NO NOME DO FIREWALL COLOQUE UM NOME DE SUA DE SUA ESCOLHA
-- NETWORK SELECIONE A QUE ESTIVER DISPONÍVEL (A MINHA FOI ACME-VPC)
-- EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME IMAGEM ABAIXO
+- Nome da regra: **regra2** (não há um nome pré-definido pelo laboratório);
+- Em network selecione a opção disponível (**ACME-VPC**);
+- EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t4-1.png)
 
@@ -58,16 +58,16 @@ tela
 
 **VPC NETWORK > FIREWALL**
 - CREATE FIREWALL RULE;
-- NO NOME DO FIREWALL COLOQUE UM NOME DE SUA DE SUA ESCOLHA;
-- NETWORK SELECIONE A QUE ESTIVER DISPONÍVEL (A MINHA FOI ACME-VPC);
-- EM TARGET TAGS É A TAG QUE O LAB TE SUGERIU CONFORME IMAGEM ABAIXO:
+- Nome da regra: **regra3** (não há um nome pré-definido pelo laboratório);
+- Em network selecione a opção disponível (**ACME-VPC**);
+- EM TARGET TAGS É A TAG FORNECIDA PELO LAB CONFORME IMAGEM ABAIXO:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t5-1.png)
 
-- NO MENU AO LADO, ABRA VPC NETWORKS EM UMA NOVA JANELA PARA PEGAR O IP DA
-VPC SOLICITADA NA TAREFA;
+- No menu à esquerda, abra em uma nova guia a opção VPC NETWORKS para copiar o IP interno da
+VPC solicitada pela tarefa, que contém **MGMT** em seu nome;
 - Habilite a porta TCP utilizando a porta 22 e CLIQUE EM CREATE;
-- AGORA VÁ NA VM **JUICE-SHOP** E ADICIONE ESSE TAG JUNTO COM TAG QUE VOCÊ ADICIONOU;
+- AGORA VÁ NA VM **JUICE-SHOP** E ADICIONE A DA TAREFA;
 - Ficarão 2 tags mesmo, porque você ESTÁ CONECTANDO UMA MÁQUINA NA OUTRA E DANDO PERMISSÃO;
 - Verifique a tarefa.
 
@@ -86,6 +86,6 @@ gcloud compute ssh juice-shop --internal-ip
 
 Com esse comando você acessa a máquina **juice-shop**
 
-- Conceda qualquer permissão solicitada teclando "Y" e enter
+- Conceda qualquer permissão solicitada teclando "Y" e enter;
 - Pressione enter 2 vezes quando solicitada uma senha para deixá-la vazia;
 - Verifique a tarefa.
