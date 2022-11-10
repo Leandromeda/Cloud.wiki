@@ -74,7 +74,7 @@ VPC solicitada pela tarefa, que contém **MGMT** em seu nome;
 VÁ EM **COMPUTE ENGINE > VM MACHINE**
 - E CLIQUE PARA CONECTAR VIA SSH NA VM BASTION.
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d3-t6-1.png)
+![image](https://user-images.githubusercontent.com/105340567/201002010-3d906766-46c3-4e2c-9274-2f41af9217e7.png)
 
 No terminal do SSH execute o comando:
 
