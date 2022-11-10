@@ -66,7 +66,7 @@ VPC solicitada pela tarefa, que contém **MGMT** em seu nome;
 - Retorne à criação da regra e inclua o IP copiado em **Source IPV4**, habilitando o protocolo TCP e utilizando a porta 22
 - CLIQUE EM CREATE;
 - AGORA VÁ NA VM **JUICE-SHOP** E ADICIONE A TAG DA TAREFA À ELA EM NETWORK TAGS;
-- Ficarão 2 tags mesmo, porque você ESTÁ CONECTANDO UMA MÁQUINA NA OUTRA E DANDO PERMISSÃO;
+- Ficarão 2 tags mesmo: uma tag para permitir a conexão entre as máquinas e outra fornecendo permissão;
 - Verifique a tarefa.
 
 ## Tarefa 6
