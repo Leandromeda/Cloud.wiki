@@ -195,9 +195,7 @@ Conclua uma das tarefas a seguir.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-5.png)
 
-4.5 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo
-
-‘
+4.5 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo:
 
 ```jsx
 export API_KEY=**MINHA_CHAVE_DE_API_CRIADA**
@@ -240,7 +238,7 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 "https://speech.googleapis.com/v1/speech:recognize?key=${API_KEY}"
 ```
 
-4.10 - Deve aparecer o seguinte retorno
+4.10 - Deve aparecer o seguinte retorno:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-8.png)
 
