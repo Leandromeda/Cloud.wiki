@@ -143,6 +143,10 @@ Estrutura do arquivo `gs://cloud-training/gsp323/runs.csv`:
 
 3 - Clicar com o botão direito em cada coluna, escolher a opção “Rename” e no painel à direita renomear de acordo com o dado abaixo
 
+```jsx
+rename type: manual mapping: [column2,'runid'], [column3,'userid'],[column4,'labid'], [column5,'lab_title'], [column6,'start'],  [column7,'end'],  [column8,'time'], [column9,'score'], [column10,'state']
+```
+
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-11.png)
 
 3.1 - No final, no painel a direita mostra todos os passos feitos até agora
