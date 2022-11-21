@@ -141,9 +141,9 @@ Estrutura do arquivo `gs://cloud-training/gsp323/runs.csv`:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-10.png)
 
-3.9 - Clicar com o botão direito em cada coluna, escolher a opção “Rename” e no painel à direita renomear de acordo com o dado abaixo
+3.9 - Localize e clique na lupa do **Search Transformations** para renomear as colunas da tabela conforme solicitado:
 
-![image](https://user-images.githubusercontent.com/105340567/203130728-beed003c-be80-4986-a868-c7f31eb1160d.png)
+![image](https://user-images.githubusercontent.com/105340567/203135337-2b474ddc-da71-4363-9312-cf88a07e431f.png)
 
 ```jsx
 rename type: manual mapping: [column2,'runid'], [column3,'userid'],
@@ -261,7 +261,7 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-11.png)
 
-4.14 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o seu, ****e execute no shell da VM.
+4.14 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o destacado em amarelo do seu laboratório e execute no SSH da VM.
 
 ```jsx
 gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result**
