@@ -109,39 +109,41 @@ Estrutura do arquivo `gs://cloud-training/gsp323/runs.csv`:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-1.png)
 
-1 - Abrir o Dataprep e clicar em Import from Cloud Storage
+3.1 - Abrir o Dataprep e clicar em Import from Cloud Storage
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-2.png)
 
-1.1 Clicar em Cloud Storage para selecionar o bucket
+3.2 Clicar em Cloud Storage para selecionar o bucket
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-3.png)
 
-1.2 - Pesquisar pelo bucket fornecido e cliclar em Go
+3.4 - Pesquisar pelo bucket fornecido e cliclar em Go
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-4.png)
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-5.png)
 
-2 - Clique 2x em Recipe para preparar os dados conforme pedido. 
+3.5 - Clique 2x em Recipe para preparar os dados conforme pedido. 
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-6.png)
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-7.png)
 
-2.1 - Clicar na coluna 10 e no painel direito clicar com o botão direito do mouse na classificação FAILURE e escolher a opção “Delete rows with selected values”
+3.6 - Clicar na coluna 10 e no painel direito clicar com o botão direito do mouse na classificação FAILURE e escolher a opção “Delete rows with selected values”
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-8.png)
 
-2.3 - Clicar com o botão direito na coluna 9 e navegar até o item “Filter rows”>“On comumm values”>”Contains”
+3.7 - Clicar com o botão direito na coluna 9 e navegar até o item “Filter rows”>“On comumm values”>”Contains”
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-9.png)
 
-2.4 - Na tela a direita colocar o padrão para filtragem conforme dado na atividade e clicar em Add para remover todos os registros que atendem a esse filtro.
+3.8 - Na tela a direita colocar o padrão para filtragem conforme dado na atividade e clicar em Add para remover todos os registros que atendem a esse filtro.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-10.png)
 
-3 - Clicar com o botão direito em cada coluna, escolher a opção “Rename” e no painel à direita renomear de acordo com o dado abaixo
+3.9 - Clicar com o botão direito em cada coluna, escolher a opção “Rename” e no painel à direita renomear de acordo com o dado abaixo
+
+![image](https://user-images.githubusercontent.com/105340567/203130728-beed003c-be80-4986-a868-c7f31eb1160d.png)
 
 ```jsx
 rename type: manual mapping: [column2,'runid'], [column3,'userid'],
@@ -149,21 +151,19 @@ rename type: manual mapping: [column2,'runid'], [column3,'userid'],
 [column7,'end'],  [column8,'time'], [column9,'score'], [column10,'state']
 ```
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-11.png)
-
-3.1 - No final, no painel a direita mostra todos os passos feitos até agora
+3.10 - No final, no painel a direita mostra todos os passos feitos até agora
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-12.png)
 
-3.2 - Clicar em Run para rodar o job
+3.11 - Clicar em Run para rodar o job
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-13.png)
 
-3.3 - Clicar em Run novamente, no canto inferior direito
+3.12 - Clicar em Run novamente, no canto inferior direito
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-14.png)
 
-3.4 - Aguardar o job finalizar para verificar a atividade
+3.13 - Aguardar o job finalizar para verificar a atividade
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-15.png)
 
@@ -177,25 +177,25 @@ Conclua uma das tarefas a seguir.
 
 - Use a API Cloud Speech do Google para analisar o arquivo de áudio `gs://cloud-training/gsp323/task4.flac`. Depois de analisar o arquivo, faça upload do relatório para `gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result` .
 
-1 - Criar uma chave de API para usar na chamada do Cloud Speech. Clicar em Credentials
+4.1 - Criar uma chave de API para usar na chamada do Cloud Speech. Clicar em Credentials
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-1.png)
 
-1.1 - Clicar em Create Credentials e escolher a opção API Key.
+4.2 - Clicar em Create Credentials e escolher a opção API Key.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-2.png)
 
-1.2 - Copiar a chave criada
+4.3 - Copiar a chave criada
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-3.png)
 
-2 - Fazer login SSH na máquina provisionada pela atividade
+4.4 - Fazer login SSH na máquina provisionada pela atividade
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-4.png)
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-5.png)
 
-2.1 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo
+4.5 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo
 
 ‘
 
@@ -205,19 +205,19 @@ export API_KEY=**MINHA_CHAVE_DE_API_CRIADA**
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-6.png)
 
-2.2 - Crie um arquivo `request.json`na linha de comando SSH. Ele será usado para criar sua solicitação à API Speech.
+4.6 - Crie um arquivo `request.json`na linha de comando SSH. Ele será usado para criar sua solicitação à API Speech.
 
 ```jsx
 touch request.json
 ```
 
-2.3 - Abrir o arquivo usando o nano conforme o comando abaixo
+4.7 - Abrir o arquivo usando o nano conforme o comando abaixo
 
 ```jsx
 sudo nano request.json
 ```
 
-2.4 - Colar o seguinte conteúdo no arquivo request.json. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X
+4.8 - Colar o seguinte conteúdo no arquivo request.json. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X
 
 ```jsx
 {
@@ -233,18 +233,18 @@ sudo nano request.json
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-7.png)
 
-3 - Faça a chamada da API com o seguinte comando no shell do linux.
+4.9 - Faça a chamada da API com o seguinte comando no shell do linux.
 
 ```jsx
 curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json \
 "https://speech.googleapis.com/v1/speech:recognize?key=${API_KEY}"
 ```
 
-3.1 - Deve aparecer o seguinte retorno
+4.10 - Deve aparecer o seguinte retorno
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-8.png)
 
-3.2 Execute o comando novamente, agora salvando o conteúdo no arquivo result.json
+4.11 Execute o comando novamente, agora salvando o conteúdo no arquivo result.json
 
 ```jsx
 curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json \
@@ -253,15 +253,15 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-9.png)
 
-4 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
+4.12 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-10.png)
 
-4.1 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
+4.13 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-11.png)
 
-5 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o seu, ****e execute no shell da VM.
+4.14 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o seu, ****e execute no shell da VM.
 
 ```jsx
 gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result**
@@ -269,6 +269,6 @@ gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-12.png)
 
-6 - Verifique a atividade
+4.15 - Verifique a atividade
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-13.png)
