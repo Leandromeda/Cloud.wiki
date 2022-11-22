@@ -159,7 +159,7 @@ rename type: manual mapping: [column2,'runid'], [column3,'userid'],
 
 3.11 - Clicar em Run para rodar o job
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-13.png)
+![image](https://user-images.githubusercontent.com/105340567/203216275-e0027c52-c5c4-4e2c-8bf8-ddecf292f98f.png)
 
 3.12 - Clicar em **Run** novamente, no canto inferior direito (mantenha as configurações padrões):
 
