@@ -67,13 +67,17 @@ Use os valores abaixo para executar um job do Dataproc.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-3.png)
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-4.png)
+![image](https://user-images.githubusercontent.com/105340567/203209832-06a0f8e0-cb7c-4277-8aa2-a19232174b2d.png)
+
+Observe o cluster criado com sucesso:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-5.png)
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-6.png)
+Observe os nós dos cluster em VM Instances:
 
-2.3 - Fazer login SSH em um dos nós do cluster:
+![image](https://user-images.githubusercontent.com/105340567/203210346-53dbbeb4-e4e4-4717-bfda-f1a7985936f2.png)
+
+2.3 - Acesse o SSH de um dos nós do cluster:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-7.png)
 
@@ -265,4 +269,4 @@ gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.
 
 4.15 - Verifique a atividade.
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-13.png)
+![image](https://user-images.githubusercontent.com/105340567/203209533-95f8a507-3c79-4a32-bbeb-cff225f03309.png)
