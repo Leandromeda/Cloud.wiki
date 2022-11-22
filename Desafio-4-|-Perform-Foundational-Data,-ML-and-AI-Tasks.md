@@ -47,6 +47,8 @@ Você precisará certificar-se que:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-11.png)  ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-12.png)
 
+1.8 - Verifique a tarefa:
+
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t1-13.png)
 
 # Tarefa 2: execute um job simples com o Dataproc
@@ -71,7 +73,7 @@ Use os valores abaixo para executar um job do Dataproc.
 
 Observe o cluster criado com sucesso:
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-5.png)
+![image](https://user-images.githubusercontent.com/105340567/203210994-da5d0d7a-c926-4a05-9b6f-d377da68209a.png)
 
 Observe os nós dos cluster em VM Instances:
 
@@ -159,15 +161,17 @@ rename type: manual mapping: [column2,'runid'], [column3,'userid'],
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-13.png)
 
-3.12 - Clicar em Run novamente, no canto inferior direito
+3.12 - Clicar em **Run** novamente, no canto inferior direito (mantenha as configurações padrões):
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-14.png)
+![image](https://user-images.githubusercontent.com/105340567/203211227-a2ccf1d7-3278-49c1-b3d0-ef28cfef7a89.png)
 
-3.13 - Aguardar o job finalizar para verificar a atividade
+3.13 - Aguardar o job finalizar para verificar a atividade:
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-15.png)
+![image](https://user-images.githubusercontent.com/105340567/203211557-307d86fa-45a0-4d28-8518-873511a82977.png)
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-16.png)
+
+3.13 - Verifique a tarefa:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t3-17.png)
 
