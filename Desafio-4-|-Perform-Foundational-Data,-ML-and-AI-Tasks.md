@@ -181,23 +181,17 @@ Conclua uma das tarefas a seguir.
 
 - Use a API Cloud Speech do Google para analisar o arquivo de áudio `gs://cloud-training/gsp323/task4.flac`. Depois de analisar o arquivo, faça upload do relatório para `gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result` .
 
-4.1 - Criar uma chave de API para usar na chamada do Cloud Speech. Clicar em Credentials
-
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-1.png)
-
-4.2 - Clicar em Create Credentials e escolher a opção API Key.
+4.1 - Criar uma chave API para usar na chamada do Cloud Speech: **APIs & Services > Credentials > Create Credentials > API Key**.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-2.png)
 
-4.3 - Copiar a chave criada
+4.3 - Copiar a chave criada:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-3.png)
 
-4.4 - Fazer login SSH na máquina provisionada pela atividade
+4.4 - Acessar via SSH a VM provisionada pelo laboratório (**lab-vm**-algumacoisa):
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-4.png)
-
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-5.png)
 
 4.5 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo:
 
