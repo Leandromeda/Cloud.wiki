@@ -185,15 +185,15 @@ Conclua uma das tarefas a seguir.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-2.png)
 
-4.3 - Copiar a chave criada:
+4.2 - Copiar a chave criada:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-3.png)
 
-4.4 - Acessar via SSH a VM provisionada pelo laboratório (**lab-vm**-algumacoisa):
+4.3 - Acessar via SSH a VM provisionada pelo laboratório (**lab-vm**-algumacoisa):
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-4.png)
 
-4.5 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo:
+4.4 - Exportar a chave de API copiada anteriormente para uma variável de ambiente, conforme abaixo:
 
 ```jsx
 export API_KEY=**MINHA_CHAVE_DE_API_CRIADA**
@@ -201,19 +201,17 @@ export API_KEY=**MINHA_CHAVE_DE_API_CRIADA**
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-6.png)
 
-4.6 - Crie um arquivo `request.json`na linha de comando SSH. Ele será usado para criar sua solicitação à API Speech.
+4.5 - Na linha de comando do SSH, crie um arquivo `request.json` e abra usando o editor **nano** para criarmos a solicitação à API Cloud Speech.
 
 ```jsx
 touch request.json
 ```
 
-4.7 - Abrir o arquivo usando o nano conforme o comando abaixo
-
 ```jsx
 sudo nano request.json
 ```
 
-4.8 - Colar o seguinte conteúdo no arquivo **request.json**. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X:
+4.6 - Colar o seguinte conteúdo no arquivo **request.json**. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X:
 
 ```jsx
 {
@@ -230,18 +228,18 @@ Ficando assim:
 
 ![image](https://user-images.githubusercontent.com/105340567/203212142-9c80802f-ceb4-4a39-8560-5a569b0b0336.png)
 
-4.9 - Faça a chamada da API com o seguinte comando no shell do linux.
+4.7 - Faça a chamada da API com o seguinte comando no shell do linux.
 
 ```jsx
 curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json \
 "https://speech.googleapis.com/v1/speech:recognize?key=${API_KEY}"
 ```
 
-4.10 - Deve aparecer o seguinte retorno:
+4.8 - Deve aparecer o seguinte retorno:
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-8.png)
 
-4.11 Execute o comando novamente, agora salvando o conteúdo no arquivo result.json
+4.9 Execute o comando novamente, agora salvando o conteúdo no arquivo result.json
 
 ```jsx
 curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json \
@@ -250,15 +248,15 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-9.png)
 
-4.12 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
+4.10 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-10.png)
 
-4.13 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
+4.11 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-11.png)
 
-4.14 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o destacado em amarelo do seu laboratório e execute no SSH da VM.
+4.12 - Agora copie o conteúdo de result.json para o bucket fornecido pela atividade, no meu caso foi: **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result,** troque para o destacado em amarelo do seu laboratório e execute no SSH da VM.
 
 ```jsx
 gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.result**
@@ -266,6 +264,6 @@ gsutil cp result.json **gs://qwiklabs-gcp-01-47effadfda7c-marking/task4-gcs-571.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-12.png)
 
-4.15 - Verifique a atividade.
+4.13 - Verifique a atividade.
 
 ![image](https://user-images.githubusercontent.com/105340567/203209533-95f8a507-3c79-4a32-bbeb-cff225f03309.png)
