@@ -248,11 +248,11 @@ curl -s -X POST -H "Content-Type: application/json" --data-binary @request.json 
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-9.png)
 
-4.10 - Para copiar o conteúdo do arquivo json para o bucket será necessário adicionar uma role na VM. Vá para o IAM & Admin.
+4.10 - Para copiar o conteúdo do arquivo json para o bucket será necessário configurar o IAM & Admin, localize o e-mail que contém **compute@developer** e edite-o clicando no lápis ao final dele.
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-10.png)
+![image](https://user-images.githubusercontent.com/105340567/203216590-b207c6a7-1c42-4816-9817-dfa39c1349f2.png)
 
-4.11 - Em Compute Engine, clique no lápis a direita para editar e adicionar uma role para o Storage Admin. Após isso clique em Save.
+4.11 - Utilize o filtro para localizar o papel **Storage Admin**; selecione e salve.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-11.png)
 
