@@ -77,8 +77,6 @@ Use os valores abaixo para executar um job do Dataproc.
 
 ![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-7.png)
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t2-8.png)
-
 2.4 - Utilize o comando a seguir para copiar o arquivo **data.txt** para a VM:
 
 ```jsx
