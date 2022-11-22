@@ -219,7 +219,7 @@ touch request.json
 sudo nano request.json
 ```
 
-4.8 - Colar o seguinte conteúdo no arquivo request.json. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X
+4.8 - Colar o seguinte conteúdo no arquivo **request.json**. Para salvar o arquivo aperte CTRL+O >ENTER e para fechar aperte CTRL+X:
 
 ```jsx
 {
@@ -232,8 +232,9 @@ sudo nano request.json
   }
 }
 ```
+Ficando assim:
 
-![Untitled](https://github.com/Leandromeda/Cloud/blob/GCP-Foundations/images/d4-t4-7.png)
+![image](https://user-images.githubusercontent.com/105340567/203212142-9c80802f-ceb4-4a39-8560-5a569b0b0336.png)
 
 4.9 - Faça a chamada da API com o seguinte comando no shell do linux.
 
