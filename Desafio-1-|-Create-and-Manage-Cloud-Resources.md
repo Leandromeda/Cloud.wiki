@@ -10,12 +10,13 @@ Link da Quest:
 
 ### Tarefa 1: crie uma instância para o projeto jumphost
 
-Criar uma VM
+Criar uma VM:
 
 - Em **Compute Engenie**, crie uma nova VM;
 - Dê o nome **`*nucleus-jumphost-137*`** à instância;
-- Use um tipo de máquina *f1-micro* (série **N1**);
-- Use o tipo de imagem padrão (Debian Linux) - já estará com essa imagem.
+- Certifique-se de que a zona da VM é a mesma informada na tarefa 2;
+- Use o tipo de máquina *f1-micro* (série **N1**);
+- Use o a imagem padrão (Debian Linux) - já estará com essa imagem.
 
 ## ****Tarefa 2: crie um cluster de serviço do Kubernetes****
 
@@ -30,7 +31,7 @@ gcloud config set compute/zone *us-east1-b*
 gcloud container clusters create cluster-1
 ```
 
-- Usar o "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como aplicação, implantando-a;
+- Usar o "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como aplicação, implantando-a:
 
 ``` shell
 gcloud container clusters get-credentials cluster-1
