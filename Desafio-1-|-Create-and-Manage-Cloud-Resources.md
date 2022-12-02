@@ -19,16 +19,18 @@ Criar uma VM
 
 ## ****Tarefa 2: crie um cluster de serviço do Kubernetes****
 
-- Primeiro crie um cluster pelo console (**Kubernetes Engine -> Clusters**) na zona us-east1-b para hospedar o serviço com o nome **cluster-1**;
+- Primeiro crie um cluster zonal pelo console (**Kubernetes Engine -> Clusters**) na **zona especificada pelo seu laboratório** para hospedar o serviço com o nome **cluster-1** (não há exigência de um nome específico);
+
+- Nos comandos a seguir, você criará o contêiner do app "hello-app". Substitua a zona do comando pela do seu laboratório:
 
 ``` shell
-gcloud config set compute/zone us-east1-b
+gcloud config set compute/zone *us-east1-b*
 ```
 ``` shell
 gcloud container clusters create cluster-1
 ```
 
-- Usar o contêiner "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como um marcador de posição que será substituído pelo trabalho da equipe mais tarde;
+- Usar o "hello-app" do Docker (`gcr.io/google-samples/hello-app:2.0`) como aplicação, implantando-a;
 
 ``` shell
 gcloud container clusters get-credentials cluster-1
