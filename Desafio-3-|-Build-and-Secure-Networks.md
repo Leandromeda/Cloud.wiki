@@ -10,11 +10,11 @@ Link do desafio final: [https://www.cloudskillsboost.google/focuses/12068](https
 ## Tarefa 2
 
 **COMPUTE ENGINE > VM´s**
-- Inicialize a máquina **bastion* clicando nos 3 pontinhos à direita, em seguida em Start/Resume;
+- Inicialize a máquina **bastion** clicando nos 3 pontinhos à direita, em seguida em Start/Resume;
 - Clique em **START** para inicializá-la;
 - Verifique a tarefa.
 
-## Tarefa 3
+## Tarefa 3 (Regra 1)
 
 **VPC NETWORK > FIREWALL**
 - Create a firewall rule;
@@ -30,11 +30,11 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 
 - Habilite o protocolo TCP utilizando a porta 22, conforme solicitado na tarefa;
 - CLIQUE EM CRIAR;
-- Introduza a tag dessa regra em *Network Tags** ao editar a VM Bastion;
+- Introduza a tag dessa regra em **Network Tags** ao editar a VM Bastion;
 - **COMPUTE ENGINE > VM MACHINES** - ABRA A VM BASTION E CLIQUE EM EDIT PARA TAL;
 - Salve a alteração e cheque seu progresso.
 
-## Tarefa 4
+## Tarefa 4 (Regra 2)
 
 **VPC NETWORK > FIREWALL**
 - Create a firewall rule;
@@ -51,7 +51,7 @@ Faremos isso para usar o [serviço de encaminhamento de TCP do Identity-Aware Pr
 - AGORA VA NA VM **JUICE-SHOP** E ADICIONE A REGRA CRIADA À ELA EM:  **COMPUTE ENGINE > VM MACHINE**
 - Verifique a tarefa.
 
-## Tarefa 5
+## Tarefa 5 (Regra 3)
 
 **VPC NETWORK > FIREWALL**
 - Create a firewall rule;
