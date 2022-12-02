@@ -14,7 +14,7 @@ Criar uma VM:
 
 - Em **Compute Engenie**, crie uma nova VM;
 - Dê o nome **`*nucleus-jumphost-137*`** à instância;
-- Certifique-se de que a zona da VM é a mesma informada na tarefa 2;
+- Certifique-se de que a zona da VM é a mesma informada na tarefa 2 do seu lab.;
 - Use o tipo de máquina *f1-micro* (série **N1**);
 - Use o a imagem padrão (Debian Linux) - já estará com essa imagem.
 
@@ -80,7 +80,7 @@ EOF
               --region us-east1
     ```
     
-- Defina uma regra de firewall chamada `*pegardoseulab*` para permitir o tráfego (80/tcp).
+- Defina uma regra de firewall com o **nome especificado no seu lab.** para permitir o tráfego (80/tcp):
     
     ```jsx
     gcloud compute firewall-rules create *accept-tcp-rule-980* \
@@ -89,13 +89,13 @@ EOF
     
     ```
     
-- Crie uma verificação de integridade.
+- Crie uma verificação de integridade:
     
     ```jsx
     gcloud compute http-health-checks create http-basic-check
     ```
     
-- Crie um grupo de instâncias gerenciadas.
+- Crie um grupo de instâncias gerenciadas:
     
     ```jsx
     gcloud compute instance-groups managed \
@@ -122,14 +122,14 @@ EOF
     ```
     
 
-- Crie um mapa de URL e direcione para ele o encaminhamento de solicitações do proxy HTTP.
+- Crie um mapa de URL e direcione para ele o encaminhamento de solicitações do proxy HTTP:
     
     ```jsx
     gcloud compute url-maps create web-server-map \
               --default-service web-server-backend
     ```
     
-- Crie uma regra de encaminhamento.
+- Crie uma regra de encaminhamento:
     
     ```jsx
     gcloud compute target-http-proxies create http-lb-proxy \
